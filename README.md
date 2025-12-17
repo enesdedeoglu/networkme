@@ -12,8 +12,8 @@ See how fast the connection process is:
   <img src="./assets/networkme.gif" width="600" alt="App Walkthrough">
 </div>
 
-👉 **Uygulamayı Denemek İçin Tıklayın:** [https://networkme.vercel.app]
-*(İpucu: En iyi deneyim için linki mobil cihazınızda açın veya tarayıcı menüsünden "Ana Ekrana Ekle" diyerek PWA özelliğini test edin.)*
+👉 **Click here to try the App:** [https://networkme.vercel.app](https://networkme.vercel.app)
+*(Tip: For the best experience, open the link on a mobile device or test the PWA feature by selecting "Add to Home Screen" from your browser menu.)*
 
 ## 💻 Interface Design
 
